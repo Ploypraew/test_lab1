@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Lab 1 | รายการอุปกรณ์</title>
+  </head>
+  <body>
+    <main class="container">
+      <header class="page-header">
+        <p class="eyebrow">GIT PRACTICE PROJECT</p>
+        <h1>รายการอุปกรณ์</h1>
+        <p class="subtitle">ฝึกแก้ไขโค้ด ทดสอบ และส่งงานผ่าน GitHub</p>
+      </header>
+
+      <section class="panel">
+        <h2>เพิ่มอุปกรณ์</h2>
+        <form id="equipment-form">
+          <label for="equipment-name">ชื่ออุปกรณ์</label>
+          <div class="form-row">
+            <input id="equipment-name" name="name" type="text"
+              placeholder="เช่น เมาส์ไร้สาย" autocomplete="off" />
+            <button type="submit">เพิ่มรายการ</button>
+          </div>
+          <p id="message" class="message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="list-heading">
+          <h2>อุปกรณ์ทั้งหมด</h2>
+          <span id="item-count" class="count">0 รายการ</span>
+        </div>
+        <ul id="equipment-list" class="equipment-list"></ul>
+      </section>
+      <footer>Test Lab 1 · เรียนรู้ Git ทีละขั้นตอน</footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
